@@ -1,7 +1,7 @@
 # hapke_tools
 I wrote this set of MATLAB functions as part of my undergraduate thesis in order to model surface albedos for particulate mediums.  It allows you to invert spectra for single-scattering albedo, compute the Hapke Bidirectional Reflectance spectrum, and integrate over the viewing hemisphere to obtain the directional-hemispherical reflectance.
 
-<img width="701" height="466" alt="brown_spectrum" src="https://github.com/user-attachments/assets/905abe38-10e4-4e5d-a3d5-d68bce0ed610" />
+<img width="350.5" height="233" alt="brown_spectrum" src="https://github.com/user-attachments/assets/905abe38-10e4-4e5d-a3d5-d68bce0ed610" />
 
 # Setup
 Simply add ```hapke_tools``` to your MATLAB path or execute directly from within the script.
