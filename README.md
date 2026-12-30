@@ -31,23 +31,29 @@ Next, configure the inputs:
 5. Specify ```S_0``` as described below.
 
 # Hapke Modeling
+
 The ```hapke``` function obtains the bidirectional reflectance spectrum of a particulate medium using Hapke's Model: https://agupubs.onlinelibrary.wiley.com/doi/10.1029/JB086iB04p03039. There are a few inputs that must be carefully configured:
-1. The phase function $p$ is a two-term Legendre polynomial with phase coefficients ```b``` and ```c```. You may need to obtain these yourself from an optical database, but $b=1.465$ and $c=0.594$ work well as proxies for soil: https://www.sciencedirect.com/science/article/pii/003442579290072R.
+
+1. The phase function $p$ is a two-term Legendre polynomial with phase coefficients ```b``` and ```c```. You may need to obtain these yourself from an optical database, but $b = 1.465$ and $c = 0.594$ work well as proxies for soil: https://www.sciencedirect.com/science/article/pii/003442579290072R.
 2. Specify ```inc``` as the incidence angle of light for your simulated spectrum.
 3. Specify ```e``` as the exitance angle of light (or detector incidence angle) for your simulated spectrum.
-4. Specify ```psi``` as the azmuth angle for your simulated spectrum.
-5. The filling factor ```phi``` is obtained by inversion of Hapke's Porosity Expression, where we use $h=0.109$ from Soilspect as cited above:
-$$
--\frac{\phi \ln\left(1 - 1.209\,\phi^{2/3}\right)}{1.209\,\phi^{2/3}} = \frac{8h}{3}
-$$   
+4. Specify ```psi``` as the azimuth angle for your simulated spectrum.
+5. The filling factor ```phi``` is obtained by inversion of Hapke's Porosity Expression, where we use $h = 0.109$ from Soilspect as cited above:
+
+   $$
+   -\frac{\phi \ln\left(1 - 1.209\,\phi^{2/3}\right)}{1.209\,\phi^{2/3}} = \frac{8h}{3}
+   $$
+
 6. Specify ```w``` as the single-scattering albedo obtained from ```invert```.
 7. The backscatter fraction ```S_0``` is obtained from the sample's real and imaginary indices of refraction $n$ and $k$ via:
-$$
-S(0)=((n-1)^2+k)/((n+1)^2+k)
-$$
+
+   $$
+   S(0) = \frac{(n-1)^2 + k}{(n+1)^2 + k}
+   $$
+
    You can obtain ```n``` and ```k``` over your desired range from a variety of optical databases. I primarily used SSHADE and the EODG Aerosol Libraries:
-   https://www.sshade.eu/
-   https://eodg.atm.ox.ac.uk/ARIA/data?Minerals/Montmorillonite/Montmorillonite_(Querry_1987)/montmorillonite_Querry_1987.ri
+   - https://www.sshade.eu/
+   - https://eodg.atm.ox.ac.uk/ARIA/data?Minerals/Montmorillonite/Montmorillonite_(Querry_1987)/montmorillonite_Querry_1987.ri
 
 # Citations
 Please cite any use of an optical database as well as Hapke's 1981 work when using these subroutines.
