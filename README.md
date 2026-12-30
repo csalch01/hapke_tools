@@ -22,7 +22,9 @@ Next, configure the inputs:
 # Hemispherical Integration
 The ```hem_hap``` function integrates the Hapke Bidirectional Reflectance computed with the inverted $\omega$ over the viewing hemisphere to obtain the hemispherical albedo. Before doing anything else:
 1. Configure the ```hapke``` function as described below.
-2. You can also adjust the resolution of the angular dimensions ```mu_e``` and ```phi_vec``` based on your compute availability. A higher resolution corresponds to more numerical integration points, and therefore a higher accuracy.\\
+2. You can also adjust the resolution of the angular dimensions ```mu_e``` and ```phi_vec``` based on your compute availability. A higher resolution corresponds to more numerical integration points, and therefore a higher accuracy.
+
+
 Next, configure the inputs:
 1. Specify the phase constants ```b``` and ```c``` to match ```hapke``` as explained in the below section.
 2. Specify ```inc``` as the incidence angle of light from the measured spectrum.
