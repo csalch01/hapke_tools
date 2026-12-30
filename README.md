@@ -40,16 +40,16 @@ The ```hapke``` function obtains the bidirectional reflectance spectrum of a par
 4. Specify ```psi``` as the azimuth angle for your simulated spectrum.
 5. The filling factor ```phi``` is obtained by inversion of Hapke's Porosity Expression, where we use $h = 0.109$ from Soilspect as cited above:
 
-   $$
-   -\frac{\phi \ln\left(1 - 1.209\,\phi^{2/3}\right)}{1.209\,\phi^{2/3}} = \frac{8h}{3}
-   $$
+$$
+-\frac{\phi \ln\left(1 - 1.209\,\phi^{2/3}\right)}{1.209\,\phi^{2/3}} = \frac{8h}{3}
+$$
 
 6. Specify ```w``` as the single-scattering albedo obtained from ```invert```.
 7. The backscatter fraction ```S_0``` is obtained from the sample's real and imaginary indices of refraction $n$ and $k$ via:
 
-   $$
-   S(0) = \frac{(n-1)^2 + k}{(n+1)^2 + k}
-   $$
+$$
+S(0) = \frac{(n-1)^2 + k}{(n+1)^2 + k}
+$$
 
    You can obtain ```n``` and ```k``` over your desired range from a variety of optical databases. I primarily used SSHADE and the EODG Aerosol Libraries:
    - https://www.sshade.eu/
