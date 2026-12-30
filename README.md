@@ -22,7 +22,7 @@ Next, configure the inputs:
 # Hemispherical Integration
 The ```hem_hap``` function integrates the Hapke Bidirectional Reflectance computed with the inverted $\omega$ over the viewing hemisphere to obtain the hemispherical albedo. Before doing anything else:
 1. Configure the ```hapke``` function as described below.
-2. You can also adjust the resolution of the angular dimensions ```mu_e``` and ```phi_vec``` based on your compute availability. A higher resolution corresponds to more numerical integration points, and therefore a higher accuracy.
+2. You can also adjust the resolution of the angular dimensions ```mu_e``` and ```phi_vec``` based on your compute availability. A higher resolution corresponds to more numerical integration points, and therefore a higher accuracy.\
 Next, configure the inputs:
 1. Specify the phase constants ```b``` and ```c``` to match ```hapke``` as explained in the below section.
 2. Specify ```inc``` as the incidence angle of light from the measured spectrum.
@@ -31,7 +31,6 @@ Next, configure the inputs:
 5. Specify ```S_0``` as described below.
 
 # Hapke Modeling
-
 The ```hapke``` function obtains the bidirectional reflectance spectrum of a particulate medium using Hapke's Model: https://agupubs.onlinelibrary.wiley.com/doi/10.1029/JB086iB04p03039. There are a few inputs that must be carefully configured:
 
 1. The phase function $p$ is a two-term Legendre polynomial with phase coefficients ```b``` and ```c```. You may need to obtain these yourself from an optical database, but $b = 1.465$ and $c = 0.594$ work well as proxies for soil: https://www.sciencedirect.com/science/article/pii/003442579290072R.
